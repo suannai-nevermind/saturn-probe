@@ -1,6 +1,6 @@
 // 手写的 Service Worker：缓存密文和静态文件。BUILD 和 FILES 由 scripts/encrypt.ts 填入。
-const BUILD = "cd8a8ac1df";
-const FILES = ["assets/index-BAV48qpu.css","assets/index-Di87vcGP.js","content.c474e29e7c32f0b4.enc","img-01.0494319168d43873.enc","img-02.7dc6c81dcf49e878.enc","img-03.4d76a03fd6f458ca.enc","img-04.2a74f26bf7b00da7.enc","img-05.8f0baef3053f8579.enc","img-06.dcb716db9b9af8bb.enc","img-07.1bc2bed9ee8b6b75.enc","img-08.14532f7a900da036.enc","img-09.73b52d5c1f75dbc4.enc","img-10.10c3dbc3c1dc7d29.enc","img-11.0c77fe2ba4157856.enc","index.html"];
+const BUILD = "c16d4d303b";
+const FILES = ["assets/index-D0Ggc1VE.js","assets/index-DAFKOPHE.css","content.116e5aa251734194.enc","img-01.a49944020281efb1.enc","img-02.280022fc0dc3716b.enc","img-03.876621703cab0c3d.enc","img-04.2a74f26bf7b00da7.enc","img-05.2d9e3e0c2ab09587.enc","img-06.0bc9d7e8b1829b19.enc","img-07.6309fdd95010a4a1.enc","img-08.ed8d8a8828ed0a86.enc","img-09.179f0a1f75b216bb.enc","img-10.b92ac81add86b3e7.enc","index.html"];
 
 // 彩排版和正式版同在一个域名下，所以缓存名里带上路径。
 const PREFIX = `saturn|${self.registration.scope}|`;
