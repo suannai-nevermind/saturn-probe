@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/index.html
+!/version.json
+!/sw.js
+!/robots.txt
+!/*.enc
+!/assets/
+!/assets/*.js
+!/assets/*.css
